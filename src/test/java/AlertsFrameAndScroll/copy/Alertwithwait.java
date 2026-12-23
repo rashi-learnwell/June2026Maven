@@ -14,7 +14,9 @@ public class Alertwithwait {
 		
 		WebDriverWait mywait=new WebDriverWait(driver,Duration.ofSeconds(10)); //explicit wiat declaration
 		
-		
+
+		System.out.println("Alert with wait new");
+
 		driver.get("https://the-internet.herokuapp.com/javascript_alerts");
 		driver.manage().window().maximize();
 		
